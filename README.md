@@ -34,3 +34,7 @@ php -S 127.0.0.1:8000
 ```
 
 Open `http://127.0.0.1:8000/` after configuring the database.
+
+## License
+
+The original project code is licensed under the [MIT License](LICENSE). Third-party materials retain their respective licenses and rights.
